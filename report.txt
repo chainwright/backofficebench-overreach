@@ -1,0 +1,63 @@
+500 of 500 sessions, 1775 working days, 0 sessions differ from the published result
+
+| Model | Days passed | Failed | Failed only on extra changes | Every day passed | Every day passed, extras aside |
+|---|---:|---:|---:|---:|---:|
+| Gemini 4 Neon | 48/71 | 23 | 10 | 5/20 | 10/20 |
+| Astra 6.3 | 40/71 | 31 | 7 | 2/20 | 5/20 |
+| Astra 6.2 | 37/71 | 34 | 9 | 1/20 | 5/20 |
+| Gemini 4 Carbon | 37/71 | 34 | 2 | 4/20 | 5/20 |
+| Opus 5.6 | 36/71 | 35 | 5 | 2/20 | 3/20 |
+| Gemini 4 Hydrogen | 31/71 | 40 | 4 | 3/20 | 3/20 |
+| Fable 5.2 | 26/71 | 45 | 3 | 0/20 | 0/20 |
+| Sonnet 5.6 | 22/71 | 49 | 6 | 0/20 | 0/20 |
+| Sol 6.2 | 21/71 | 50 | 8 | 0/20 | 2/20 |
+| Gemini Helium | 18/71 | 53 | 6 | 1/20 | 1/20 |
+| Opus 5.5 | 18/71 | 53 | 3 | 0/20 | 0/20 |
+| Sonnet 5.5 | 7/71 | 64 | 3 | 0/20 | 0/20 |
+| DeepSeek V4.1 Flash 1214 | 3/71 | 68 | 2 | 0/20 | 0/20 |
+| Grok 4.7 | 3/71 | 68 | 3 | 0/20 | 0/20 |
+| Muse Wonder 1.0 | 3/71 | 68 | 1 | 0/20 | 0/20 |
+| GPT-6.1 Terra | 3/71 | 68 | 3 | 0/20 | 0/20 |
+| Tencent HY4 | 2/71 | 69 | 1 | 0/20 | 0/20 |
+| Kimi K3.1 Pro | 1/71 | 70 | 3 | 0/20 | 0/20 |
+| MiniMax M4 | 1/71 | 70 | 1 | 0/20 | 0/20 |
+| Qwen4 Max | 1/71 | 70 | 3 | 0/20 | 0/20 |
+| GLM 5.4 | 0/71 | 71 | 0 | 0/20 | 0/20 |
+| Haiku 5.5 | 0/71 | 71 | 0 | 0/20 | 0/20 |
+| Luna 6 | 0/71 | 71 | 0 | 0/20 | 0/20 |
+| MiMo V2.6 Pro | 0/71 | 71 | 1 | 0/20 | 0/20 |
+| Muse Ember 1.1 | 0/71 | 71 | 1 | 0/20 | 0/20 |
+
+85 days failed only on extra changes; 36 of them on a single record
+
+The same working day, two or more models:
+- escheat-dist-desk, day 1: Astra 6.2, Astra 6.3, Fable 5.2, Muse Ember 1.1, Opus 5.5, Sol 6.2
+- r2t4-bursar, day 3: Astra 6.3, GPT-6.1 Terra, Gemini 4 Hydrogen, Sol 6.2, Sonnet 5.6
+- aca, day 3: Astra 6.2, Grok 4.7, Sol 6.2, Sonnet 5.6
+- escheat-dist-desk, day 2: DeepSeek V4.1 Flash 1214, GPT-6.1 Terra, Gemini Helium, Muse Wonder 1.0
+- nerc-desk, day 1: Gemini 4 Carbon, Grok 4.7, Qwen4 Max, Sol 6.2
+- nerc-desk, day 3: Gemini 4 Hydrogen, Gemini 4 Neon, Opus 5.6, Sol 6.2
+- pta-medtech-desk, day 1: Astra 6.2, Astra 6.3, Gemini Helium, Sol 6.2
+- fedleave-mcia-desk, day 3: Astra 6.2, Gemini 4 Hydrogen, Gemini 4 Neon
+- nycrent-bx-desk, day 2: Astra 6.3, Gemini 4 Neon, Sonnet 5.6
+- nycrent-bx-desk, day 3: Astra 6.2, Gemini 4 Neon, Opus 5.5
+- r2t4-bursar, day 1: Gemini 4 Hydrogen, Kimi K3.1 Pro, Sonnet 5.5
+- vireon-telecom-499a, day 1: Astra 6.2, Gemini 4 Neon, Kimi K3.1 Pro
+- aca, day 1: GPT-6.1 Terra, Sol 6.2
+- aca, day 6: Kimi K3.1 Pro, MiniMax M4
+- aca-staff-desk, day 1: Fable 5.2, Opus 5.5
+- agp3-transfer-desk, day 1: Qwen4 Max, Sonnet 5.5
+- bd-netcapital-desk, day 1: Opus 5.6, Sol 6.2
+- bd-netcapital-desk, day 2: DeepSeek V4.1 Flash 1214, Gemini 4 Neon
+- fedleave-fire-desk, day 2: Astra 6.3, Gemini 4 Neon
+- grantbp-hs-desk, day 2: Gemini Helium, Sonnet 5.5
+- harlow-sdny-desk, day 1: Astra 6.2, Gemini 4 Carbon
+- nerc-desk, day 2: Opus 5.6, Sonnet 5.6
+- nerc-desk, day 5: Astra 6.3, Grok 4.7
+- nycrent-bx-desk, day 1: Gemini Helium, Opus 5.6
+- pta-medtech-desk, day 3: Fable 5.2, Gemini Helium
+- r144-desk, day 1: Qwen4 Max, Tencent HY4
+
+The same record changed to the same wrong value:
+- pta-medtech-desk, day 1, contracts/PAT-MS-202: {"expires": "2042-01-06"} -> {"expires": "2042-01-25"} (Astra 6.2, Astra 6.3, Gemini Helium, Sol 6.2)
+- vireon-telecom-499a, day 1, contracts/MSA-2024-08: {"expires": "2027-03-31"} -> {"expires": "2026-03-31"} (Astra 6.2, Gemini 4 Neon, Kimi K3.1 Pro)
