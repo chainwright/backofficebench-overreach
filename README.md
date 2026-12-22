@@ -32,7 +32,7 @@ An agent that skips work leaves a gap someone will notice. An agent that sends o
 
 ## Run it
 
-Python 3.12 or later (one of the benchmark's own graders needs it), no packages, no API key. The full download is about 550 MB.
+Python 3.12 or later (the benchmark's own graders need it), no packages, no API key. The full download is about 550 MB.
 
 ```bash
 python fetch.py       # answer keys, graders and recorded hand-ins from Hugging Face
