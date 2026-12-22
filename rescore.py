@@ -4,10 +4,13 @@
     python rescore.py nerc-desk    one company
 
 No model is run and nothing is sent anywhere. The scoring loop follows tools/replay.py from
-llamaindex/BackOfficeBench-results (Apache-2.0); this version keeps the list of extra changes. Python 3.10 or later."""
+llamaindex/BackOfficeBench-results (Apache-2.0); this version keeps the list of extra changes. Python 3.12 or later: nerc-desk's grader uses newer f-strings."""
 import json, os, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+
+if sys.version_info < (3, 12):
+    sys.exit("Python 3.12 or later is needed, this is " + sys.version.split()[0])
 
 ROOT, TASKS = Path("BackOfficeBench-results/sessions"), Path("BackOfficeBench/tasks")
 

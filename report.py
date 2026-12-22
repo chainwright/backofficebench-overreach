@@ -11,6 +11,9 @@ desk = C.defaultdict(list)
 for r in rows:
     desk[(r["model"], r["company"])].append(r)
 
+if not rows:
+    sys.exit("nothing scored yet: run fetch.py, then rescore.py")
+
 differ = [k for k, v in desk.items() if published[k] != [r["ok"] for r in v]]
 print(f"{len(desk)} of {len(S)} sessions, {len(rows)} working days, {len(differ)} sessions differ from the published result")
 if differ:
