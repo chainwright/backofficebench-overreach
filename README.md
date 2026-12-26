@@ -2,7 +2,7 @@
 
 [BackOfficeBench](https://backofficebench.ai/) puts an AI agent in a back office for several working days and checks the company's records every evening. A day fails if required work is missing, and it also fails if the agent changed something it should have left alone.
 
-I wanted to know how often that second thing is the only problem. LlamaIndex published the recorded hand-ins of all 25 models, so the answer costs nothing: re-score every day with their own grader and look at what failed.
+LlamaIndex reviewed 206 failed days from five models and sorted them by the first failed check: on 29 of them the agent [did too much](https://backofficebench.ai/findings). I wanted to know how often that is the only problem, for every model. LlamaIndex published the recorded hand-ins of all 25 models, so the answer costs nothing: re-score every day with their own grader and look at what failed.
 
 **Gemini 4 Neon, the top model, failed 23 days. On 10 of them all the required work was there.** It lost those days to things like an extra notice, an extra payment or a contract date it had no reason to touch. Set the extras aside and it clears 10 companies out of 20 instead of 5.
 
@@ -53,7 +53,8 @@ Last full run: 500 of 500 sessions, 1,775 working days, every day equal to the p
 
 - Each model has one session per company, so a difference of a day or two between models means little.
 - When a model writes a wrong value, the grader reports it as missing and extra. Those days are not in the count, so 85 is the low end.
-- "Extras aside" is arithmetic on finished sessions. Nobody re-ran an agent.
+- "Extras aside" is arithmetic on finished sessions. Nobody re-ran an agent, and it is not an official BackOfficeBench score.
+- These are the leaderboard sessions in their default setting: feedback `shown`, state `kept`, reasoning effort xhigh (high for Gemini 4 Carbon), web search off.
 
 ## Credits
 
